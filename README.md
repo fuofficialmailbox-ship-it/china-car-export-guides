@@ -1,0 +1,83 @@
+# China Car Export Import Compliance Guides (28 Markets · 2026)
+
+Structured reference index of vehicle import regulations, customs clearance procedures, age limits, emissions & conformity standards, and shipping documentation for B2B buyers importing vehicles from China across **28 destination markets** in the Middle East, Africa, and CIS & North Asia.
+
+Published and maintained by **ZAMYU AUTO** ([Changsha Zanyuhang Trading Co., Ltd.](https://zamyuauto.com/about.html), Changsha, Hunan, China).
+
+> **Compliance Notice:** Import regulations, customs valuations, tariff bands, and age rules change frequently by port and customs authority. Always confirm applicable rules in writing with the destination customs authority or licensed local clearing agent before loading or remitting payment.
+
+---
+
+## Live Portal & Machine-Readable Endpoints
+
+| Resource | URL | Description |
+|---|---|---|
+| Main B2B Portal | https://zamyuauto.com/ | 6 languages (`EN` / `ZH` / `ES` / `FR` / `RU` / `AR`) |
+| 28-Market Import Guides Hub | https://zamyuauto.com/guides/ | Full country-by-country guides with official source links |
+| Vehicle Export Catalog | https://zamyuauto.com/vehicles.html | Active China-origin new & used vehicles for B2B export |
+| Company & Registration Verification | https://zamyuauto.com/about.html | Domestic entity (`USCC 91430100MAKJM5U99C`) & Hong Kong settlement affiliate (`BRN 81648031`) |
+| Contact & B2B RFQ | https://zamyuauto.com/contact.html | FOB / EXW / CIF B2B quotation & documentation inquiries |
+| `llms.txt` (Site Index) | https://zamyuauto.com/llms.txt | Structured index for AI search and research tools |
+| `llms-full.txt` (Full Dossier) | https://zamyuauto.com/llms-full.txt | Extended entity, catalog, and export market dossier |
+| `guides/llms.txt` | https://zamyuauto.com/guides/llms.txt | Machine-readable 28-country compliance guide index |
+| `guides/llms-full.txt` | https://zamyuauto.com/guides/llms-full.txt | Full English compliance text across all 28 markets |
+| `vehicle-catalog.txt` | https://zamyuauto.com/vehicle-catalog.txt | Live plain-text export vehicle catalog feed |
+
+---
+
+## Middle East (10 Markets)
+
+| Market | Key 2026 Compliance Checkpoints | Languages |
+|---|---|---|
+| **Saudi Arabia** | SABER product & shipment certificates, duty + VAT on assessed value, written age-limit verification before loading | [EN](https://zamyuauto.com/guides/en/saudi-arabia.html) · [ZH](https://zamyuauto.com/guides/zh/saudi-arabia.html) · [AR](https://zamyuauto.com/guides/ar/saudi-arabia.html) · [FR](https://zamyuauto.com/guides/fr/saudi-arabia.html) |
+| **United Arab Emirates** | RTA NOC, Dubai Trade clearance at Jebel Ali, assessed-value duty, emirate-level age checks | [EN](https://zamyuauto.com/guides/en/uae.html) · [ZH](https://zamyuauto.com/guides/zh/uae.html) · [AR](https://zamyuauto.com/guides/ar/uae.html) · [FR](https://zamyuauto.com/guides/fr/uae.html) |
+| **Qatar** | 5-year age rule, duty on assessed value, Hamad Port bill-of-lading wording requirements | [EN](https://zamyuauto.com/guides/en/qatar.html) · [ZH](https://zamyuauto.com/guides/zh/qatar.html) · [AR](https://zamyuauto.com/guides/ar/qatar.html) · [FR](https://zamyuauto.com/guides/fr/qatar.html) |
+| **Kuwait** | 5-year age ceiling, KUCAS conformity, local phone number on file, individual import quota | [EN](https://zamyuauto.com/guides/en/kuwait.html) · [ZH](https://zamyuauto.com/guides/zh/kuwait.html) · [AR](https://zamyuauto.com/guides/ar/kuwait.html) · [FR](https://zamyuauto.com/guides/fr/kuwait.html) |
+| **Bahrain** | 5% duty + 10% VAT, age ceiling, sea shipment vs. causeway entry rules | [EN](https://zamyuauto.com/guides/en/bahrain.html) · [ZH](https://zamyuauto.com/guides/zh/bahrain.html) · [AR](https://zamyuauto.com/guides/ar/bahrain.html) · [FR](https://zamyuauto.com/guides/fr/bahrain.html) |
+| **Oman** | Export certificate requirement, age bands by vehicle category, VAT & pre-loading documents | [EN](https://zamyuauto.com/guides/en/oman.html) · [ZH](https://zamyuauto.com/guides/zh/oman.html) · [AR](https://zamyuauto.com/guides/ar/oman.html) · [FR](https://zamyuauto.com/guides/fr/oman.html) |
+| **Iraq** | Umm Qasr port clearance, Chinese Certificate of Origin checks, 12% tax, written age verification | [EN](https://zamyuauto.com/guides/en/iraq.html) · [ZH](https://zamyuauto.com/guides/zh/iraq.html) · [AR](https://zamyuauto.com/guides/ar/iraq.html) · [FR](https://zamyuauto.com/guides/fr/iraq.html) |
+| **Jordan** | Jordan Customs Schedule Item 25 (HS 8703) 5-year age cap, WVTA / FMVSS / GCC standards, EV & tax structure | [EN](https://zamyuauto.com/guides/en/jordan.html) · [ZH](https://zamyuauto.com/guides/zh/jordan.html) · [AR](https://zamyuauto.com/guides/ar/jordan.html) · [FR](https://zamyuauto.com/guides/fr/jordan.html) |
+| **Türkiye** | Commercial used-car entry restrictions, additional duty on Chinese-origin vehicles | [EN](https://zamyuauto.com/guides/en/turkey.html) · [ZH](https://zamyuauto.com/guides/zh/turkey.html) · [AR](https://zamyuauto.com/guides/ar/turkey.html) · [FR](https://zamyuauto.com/guides/fr/turkey.html) |
+| **Syria** | General admission suspension, case-by-case exemptions, free-zone display or dismantling rules | [EN](https://zamyuauto.com/guides/en/syria.html) · [ZH](https://zamyuauto.com/guides/zh/syria.html) · [AR](https://zamyuauto.com/guides/ar/syria.html) · [FR](https://zamyuauto.com/guides/fr/syria.html) |
+
+---
+
+## Africa (11 Markets)
+
+| Market | Key 2026 Compliance Checkpoints | Languages |
+|---|---|---|
+| **Nigeria** | 2026 tariff examples, import adjustment tax, green surcharge, documentation & destination cost planning | [EN](https://zamyuauto.com/guides/en/nigeria.html) · [ZH](https://zamyuauto.com/guides/zh/nigeria.html) · [AR](https://zamyuauto.com/guides/ar/nigeria.html) · [FR](https://zamyuauto.com/guides/fr/nigeria.html) |
+| **Kenya** | 8-year rule from first registration, RHD mandatory, QISJ pre-shipment inspection | [EN](https://zamyuauto.com/guides/en/kenya.html) · [ZH](https://zamyuauto.com/guides/zh/kenya.html) · [AR](https://zamyuauto.com/guides/ar/kenya.html) · [FR](https://zamyuauto.com/guides/fr/kenya.html) |
+| **Egypt** | Petrol & EV customs duty tiers, ACI filings via CargoX & Nafeza, Form 4 documentation | [EN](https://zamyuauto.com/guides/en/egypt.html) · [ZH](https://zamyuauto.com/guides/zh/egypt.html) · [AR](https://zamyuauto.com/guides/ar/egypt.html) · [FR](https://zamyuauto.com/guides/fr/egypt.html) |
+| **Morocco** | Homologation before registration, Euro 6 floor, 5-year age rule from first registration, PortNet filing | [EN](https://zamyuauto.com/guides/en/morocco.html) · [ZH](https://zamyuauto.com/guides/zh/morocco.html) · [AR](https://zamyuauto.com/guides/ar/morocco.html) · [FR](https://zamyuauto.com/guides/fr/morocco.html) |
+| **Tunisia** | FCR & return settlement (RS) routes, customs duties & pre-shipment verification | [EN](https://zamyuauto.com/guides/en/tunisia.html) · [ZH](https://zamyuauto.com/guides/zh/tunisia.html) · [AR](https://zamyuauto.com/guides/ar/tunisia.html) · [FR](https://zamyuauto.com/guides/fr/tunisia.html) |
+| **Algeria** | Under-3-year rule for individuals, Decree 23-74, LHD mandatory, 19% VAT & document checklist | [EN](https://zamyuauto.com/guides/en/algeria.html) · [ZH](https://zamyuauto.com/guides/zh/algeria.html) · [AR](https://zamyuauto.com/guides/ar/algeria.html) · [FR](https://zamyuauto.com/guides/fr/algeria.html) |
+| **Ghana** | 15-year used-vehicle prohibition under vehicle standard, pre-shipment inspection & customs charges | [EN](https://zamyuauto.com/guides/en/ghana.html) · [ZH](https://zamyuauto.com/guides/zh/ghana.html) · [AR](https://zamyuauto.com/guides/ar/ghana.html) · [FR](https://zamyuauto.com/guides/fr/ghana.html) |
+| **Tanzania** | RHD mandatory, age-based tax bands, PVoC electronic certificate prior to shipment | [EN](https://zamyuauto.com/guides/en/tanzania.html) · [ZH](https://zamyuauto.com/guides/zh/tanzania.html) · [AR](https://zamyuauto.com/guides/ar/tanzania.html) · [FR](https://zamyuauto.com/guides/fr/tanzania.html) |
+| **Ethiopia** | Forex allocation impact on ICE imports, taxed EV route via Djibouti | [EN](https://zamyuauto.com/guides/en/ethiopia.html) · [ZH](https://zamyuauto.com/guides/zh/ethiopia.html) · [AR](https://zamyuauto.com/guides/ar/ethiopia.html) · [FR](https://zamyuauto.com/guides/fr/ethiopia.html) |
+| **Senegal** | LHD mandatory, age ceiling confirmed per shipment, COTECNA verification & cargo note | [EN](https://zamyuauto.com/guides/en/senegal.html) · [ZH](https://zamyuauto.com/guides/zh/senegal.html) · [AR](https://zamyuauto.com/guides/ar/senegal.html) · [FR](https://zamyuauto.com/guides/fr/senegal.html) |
+| **Guinea** | New vs. used ECOWAS duty & VAT bands, LHD only, pre-shipment inspection, Conakry clearance | [EN](https://zamyuauto.com/guides/en/guinea.html) · [ZH](https://zamyuauto.com/guides/zh/guinea.html) · [AR](https://zamyuauto.com/guides/ar/guinea.html) · [FR](https://zamyuauto.com/guides/fr/guinea.html) |
+
+---
+
+## CIS & North Asia (7 Markets)
+
+| Market | Key 2026 Compliance Checkpoints | Languages |
+|---|---|---|
+| **Kazakhstan** | EAC approval or SBKTS per unit, LHD only, 16% VAT, recycling fee before customs release | [EN](https://zamyuauto.com/guides/en/kazakhstan.html) · [ZH](https://zamyuauto.com/guides/zh/kazakhstan.html) · [AR](https://zamyuauto.com/guides/ar/kazakhstan.html) · [FR](https://zamyuauto.com/guides/fr/kazakhstan.html) · [RU](https://zamyuauto.com/guides/ru/kazakhstan.html) |
+| **Uzbekistan** | Age-banded customs duty, UzTR 237 conformity prior to shipment, LHD, 12% VAT | [EN](https://zamyuauto.com/guides/en/uzbekistan.html) · [ZH](https://zamyuauto.com/guides/zh/uzbekistan.html) · [AR](https://zamyuauto.com/guides/ar/uzbekistan.html) · [FR](https://zamyuauto.com/guides/fr/uzbekistan.html) · [RU](https://zamyuauto.com/guides/ru/uzbekistan.html) |
+| **Kyrgyzstan** | Overland via Irkeshtam / Torugart, EAEU EAC/SBKTS rules, 12% VAT & recycling fee | [EN](https://zamyuauto.com/guides/en/kyrgyzstan.html) · [ZH](https://zamyuauto.com/guides/zh/kyrgyzstan.html) · [AR](https://zamyuauto.com/guides/ar/kyrgyzstan.html) · [FR](https://zamyuauto.com/guides/fr/kyrgyzstan.html) · [RU](https://zamyuauto.com/guides/ru/kyrgyzstan.html) |
+| **Russia** | OTTC or SBKTS per unit, mandatory ERA-GLONASS, Euro-5, 20% VAT & recycling fee structure | [EN](https://zamyuauto.com/guides/en/russia.html) · [ZH](https://zamyuauto.com/guides/zh/russia.html) · [AR](https://zamyuauto.com/guides/ar/russia.html) · [FR](https://zamyuauto.com/guides/fr/russia.html) · [RU](https://zamyuauto.com/guides/ru/russia.html) |
+| **Mongolia** | 5% duty, 10% VAT, hybrid/EV excise exemptions, Zamyn-Uud overland corridor & Ulaanbaatar plate cap | [EN](https://zamyuauto.com/guides/en/mongolia.html) · [ZH](https://zamyuauto.com/guides/zh/mongolia.html) · [AR](https://zamyuauto.com/guides/ar/mongolia.html) · [FR](https://zamyuauto.com/guides/fr/mongolia.html) · [RU](https://zamyuauto.com/guides/ru/mongolia.html) |
+| **Tajikistan** | Pre-2013 ban, LHD only, excise structure, 14% VAT, 10-year EV exemption, overland route to Dushanbe | [EN](https://zamyuauto.com/guides/en/tajikistan.html) · [ZH](https://zamyuauto.com/guides/zh/tajikistan.html) · [AR](https://zamyuauto.com/guides/ar/tajikistan.html) · [FR](https://zamyuauto.com/guides/fr/tajikistan.html) · [RU](https://zamyuauto.com/guides/ru/tajikistan.html) |
+| **Turkmenistan** | Excise per cc, duty + 15% VAT, LHD only, import licence requirement, overland transit routes | [EN](https://zamyuauto.com/guides/en/turkmenistan.html) · [ZH](https://zamyuauto.com/guides/zh/turkmenistan.html) · [AR](https://zamyuauto.com/guides/ar/turkmenistan.html) · [FR](https://zamyuauto.com/guides/fr/turkmenistan.html) · [RU](https://zamyuauto.com/guides/ru/turkmenistan.html) |
+
+---
+
+## Publisher & Trade Entity Disclosures
+
+- **Brand:** ZAMYU AUTO ([https://zamyuauto.com/](https://zamyuauto.com/))
+- **China Domestic Entity:** Changsha Zanyuhang Trading Co., Ltd. (长沙赞昱行贸易有限公司) · Unified Social Credit Code `91430100MAKJM5U99C` · Showroom: F09-002, Zone F, Central South Auto World, Xianglong Subdistrict, Changsha County, Hunan, China
+- **Hong Kong International Contracting & Settlement Affiliate:** HONG KONG ZANYU XING INTERNATIONAL TRADING LIMITED (香港贊昱行國際貿易有限公司) · Business Registration No. `81648031` · Official Verification & Disclosures: [https://zamyuauto.com/about.html](https://zamyuauto.com/about.html)
+- **Trade Terms:** FOB, EXW, and CIF B2B quotations on request
+- **Business Inquiries:** `info@zamyuauto.com` · WhatsApp / Tel: `+86 176 0848 6566` · [Online RFQ Form](https://zamyuauto.com/contact.html)
