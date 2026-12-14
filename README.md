@@ -13,6 +13,7 @@ Published and maintained by **ZAMYU AUTO** ([Changsha Zanyuhang Trading Co., Ltd
 - **Static Web Index (GitHub Pages):** https://fuofficialmailbox-ship-it.github.io/china-car-export-guides/
 - **Structured 28-Market JSON Feed:** https://fuofficialmailbox-ship-it.github.io/china-car-export-guides/data/markets-2026.json
 - **Pre-Shipment Export Compliance Checklist (Gist):** https://gist.github.com/fuofficialmailbox-ship-it/0db80acf051008d228c4123892e962e0
+- **Multilingual Compliance Summaries (Telegraph):** [English (28 Markets)](https://telegra.ph/China-Car-Export-Import-Compliance-Guides-28-Markets--2026-12-14) · [Русский (СНГ и Россия)](https://telegra.ph/Import-avtomobilej-iz-Kitaya-v-SNG-i-Rossiyu-2026-spravochnik-ZAMYU-AUTO-12-14) · [العربية (الشرق الأوسط)](https://telegra.ph/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D8%B3%D8%AA%D9%8A%D8%B1%D8%A7%D8%AF-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D9%85%D9%86-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7-2026--ZAMYU-AUTO-12-14)
 
 | Resource | URL | Description |
 |---|---|---|
