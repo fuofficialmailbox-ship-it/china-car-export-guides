@@ -1,0 +1,354 @@
+{
+  "version": "2026-12-15",
+  "publisher": {
+    "brand": "ZAMYU AUTO",
+    "entity_cn": "Changsha Zanyuhang Trading Co., Ltd.",
+    "uscc": "91430100MAKJM5U99C",
+    "entity_hk": "HONG KONG ZANYU XING INTERNATIONAL TRADING LIMITED",
+    "hk_brn": "81648031",
+    "portal": "https://zamyuauto.com/",
+    "import_checker": "https://zamyuauto.com/import-checker.html",
+    "compare_hub": "https://zamyuauto.com/compare.html",
+    "nigeria_hub": "https://zamyuauto.com/market-nigeria.html"
+  },
+  "comparisons": [
+    {
+      "slug": "jetour-t2-vs-deepal-g318",
+      "url": "https://zamyuauto.com/compare/jetour-t2-vs-deepal-g318",
+      "segment": "Rugged Boxy Hybrid SUVs",
+      "target_markets": [
+        "Middle East (UAE / Saudi / Jordan)",
+        "Nigeria & West Africa",
+        "Central Asia (Kazakhstan / Uzbekistan)"
+      ],
+      "vehicle_a": {
+        "name": "Jetour T2 (Shanhai C-DM)",
+        "url": "https://zamyuauto.com/vehicles/chery-jetour-traveller-c-dm-shanhai-t2-2024-87",
+        "powertrain": "PHEV (Plug-in Hybrid)",
+        "displacement": "1.5T",
+        "drivetrain": "FWD",
+        "max_power": "280 kW"
+      },
+      "vehicle_b": {
+        "name": "Deepal G318",
+        "url": "https://zamyuauto.com/vehicles/deepal-g318-2025-7",
+        "powertrain": "EREV (Extended-Range Hybrid)",
+        "displacement": "1.5L",
+        "drivetrain": "AWD",
+        "max_power": "316 kW"
+      }
+    },
+    {
+      "slug": "jetour-t2-vs-fangchengbao-ti7",
+      "url": "https://zamyuauto.com/compare/jetour-t2-vs-fangchengbao-ti7",
+      "segment": "1.5T Boxy PHEV SUVs",
+      "target_markets": [
+        "UAE & Saudi Arabia",
+        "Kazakhstan & Uzbekistan",
+        "Nigeria & West Africa"
+      ],
+      "vehicle_a": {
+        "name": "Jetour T2 (Shanhai C-DM)",
+        "url": "https://zamyuauto.com/vehicles/chery-jetour-traveller-c-dm-shanhai-t2-2024-87",
+        "powertrain": "PHEV (Plug-in Hybrid)",
+        "displacement": "1.5T",
+        "drivetrain": "FWD",
+        "max_power": "280 kW"
+      },
+      "vehicle_b": {
+        "name": "Fangchengbao Ti7 4WD Ultra",
+        "url": "https://zamyuauto.com/vehicles/fangchengbao-ti7-2025-model-190km-4wd-ultra-edition-19",
+        "powertrain": "PHEV (Plug-in Hybrid)",
+        "displacement": "1.5T",
+        "drivetrain": "AWD",
+        "max_power": "485 kW"
+      }
+    },
+    {
+      "slug": "toyota-rav4-hybrid-vs-byd-sealion-06-dmi",
+      "url": "https://zamyuauto.com/compare/toyota-rav4-hybrid-vs-byd-sealion-06-dmi",
+      "segment": "Global Hybrid SUVs (HEV vs PHEV)",
+      "target_markets": [
+        "Nigeria & West Africa",
+        "UAE / Saudi / Jordan",
+        "Central Asia & Caucasus"
+      ],
+      "vehicle_a": {
+        "name": "Toyota RAV4 Hybrid 2.0L",
+        "url": "https://zamyuauto.com/vehicles/toyota-rav4-2026-hybrid-2-0l-fwd-luxury-version-22",
+        "powertrain": "HEV (Self-Charging Hybrid)",
+        "displacement": "2.0L",
+        "drivetrain": "FWD",
+        "max_power": "144 (System) kW"
+      },
+      "vehicle_b": {
+        "name": "BYD Sealion 06 DM-i 205",
+        "url": "https://zamyuauto.com/vehicles/byd-sealion-06-dm-i-205-navigator-plus-2026-45",
+        "powertrain": "PHEV (Plug-in Hybrid)",
+        "displacement": "1.5L",
+        "drivetrain": "FWD",
+        "max_power": "160 (Motor) kW"
+      }
+    },
+    {
+      "slug": "byd-yuan-plus-vs-deepal-s05",
+      "url": "https://zamyuauto.com/compare/byd-yuan-plus-vs-deepal-s05",
+      "segment": "Compact Pure Electric SUVs (BEV)",
+      "target_markets": [
+        "Jordan & UAE",
+        "Ethiopia (EV Corridor)",
+        "Uzbekistan & CIS"
+      ],
+      "vehicle_a": {
+        "name": "BYD Yuan Plus (Atto 3) 540km",
+        "url": "https://zamyuauto.com/vehicles/byd-yuan-plus-2026-540km-overtype-46",
+        "powertrain": "BEV (Pure Electric)",
+        "displacement": "Electric",
+        "drivetrain": "RWD",
+        "max_power": "200 kW"
+      },
+      "vehicle_b": {
+        "name": "Deepal S05 520 Ultra",
+        "url": "https://zamyuauto.com/vehicles/deepal-s05-520ultra-2026-71",
+        "powertrain": "BEV (Pure Electric)",
+        "displacement": "EV",
+        "drivetrain": "RWD",
+        "max_power": "200 kW"
+      }
+    },
+    {
+      "slug": "byd-sealion-05-ev-vs-byd-yuan-plus",
+      "url": "https://zamyuauto.com/compare/byd-sealion-05-ev-vs-byd-yuan-plus",
+      "segment": "BYD Electric SUV Showdown",
+      "target_markets": [
+        "UAE / Jordan / Egypt",
+        "Ethiopia & North Africa",
+        "Uzbekistan & Kazakhstan"
+      ],
+      "vehicle_a": {
+        "name": "BYD Sealion 05 EV 520km",
+        "url": "https://zamyuauto.com/vehicles/byd-sealion-05-ev-2025-520km-smart-navigation-65",
+        "powertrain": "BEV (Pure Electric)",
+        "displacement": "Electric",
+        "drivetrain": "RWD",
+        "max_power": "160 kW"
+      },
+      "vehicle_b": {
+        "name": "BYD Yuan Plus 540km",
+        "url": "https://zamyuauto.com/vehicles/byd-yuan-plus-2026-540km-overtype-46",
+        "powertrain": "BEV (Pure Electric)",
+        "displacement": "Electric",
+        "drivetrain": "RWD",
+        "max_power": "200 kW"
+      }
+    },
+    {
+      "slug": "geely-atlas-vs-geely-coolray",
+      "url": "https://zamyuauto.com/compare/geely-atlas-vs-geely-coolray",
+      "segment": "Sub-2.0L Petrol SUVs (ICE)",
+      "target_markets": [
+        "Nigeria & West Africa",
+        "Algeria & North Africa",
+        "Kazakhstan / Russia / Central Asia"
+      ],
+      "vehicle_a": {
+        "name": "Geely Atlas (Boyue) 1.5TD",
+        "url": "https://zamyuauto.com/vehicles/geely-atlas-boyue-2026-1-5td-premium-62",
+        "powertrain": "Petrol (92#)",
+        "displacement": "1.5T",
+        "drivetrain": "FWD",
+        "max_power": "133 kW"
+      },
+      "vehicle_b": {
+        "name": "Geely Coolray 1.5L",
+        "url": "https://zamyuauto.com/vehicles/geely-coolray-2025-2",
+        "powertrain": "Petrol (92#)",
+        "displacement": "1.5L",
+        "drivetrain": "FWD",
+        "max_power": "93 kW"
+      }
+    },
+    {
+      "slug": "denza-d9-vs-voyah-dream",
+      "url": "https://zamyuauto.com/compare/denza-d9-vs-voyah-dream",
+      "segment": "Executive 7-Seat Hybrid MPVs",
+      "target_markets": [
+        "UAE / Saudi / Qatar VIP Fleets",
+        "Nigeria Executive Transport",
+        "Kazakhstan / Russia / CIS"
+      ],
+      "vehicle_a": {
+        "name": "Denza D9 2nd Gen DM-i AWD",
+        "url": "https://zamyuauto.com/vehicles/denza-d9-2026-2nd-gen-dm-i-awd-flash-noble-47",
+        "powertrain": "PHEV (Plug-in Hybrid)",
+        "displacement": "1.5T",
+        "drivetrain": "AWD",
+        "max_power": "245 (Dual Motor) kW"
+      },
+      "vehicle_b": {
+        "name": "Voyah Dream 2026 PHEV AWD",
+        "url": "https://zamyuauto.com/vehicles/voyah-dream-2026-phev-8",
+        "powertrain": "PHEV (Plug-in Hybrid)",
+        "displacement": "1.5L",
+        "drivetrain": "AWD",
+        "max_power": "480 kW"
+      }
+    },
+    {
+      "slug": "byd-seagull-vs-geely-ex2",
+      "url": "https://zamyuauto.com/compare/byd-seagull-vs-geely-ex2",
+      "segment": "Affordable Urban EV Hatchbacks",
+      "target_markets": [
+        "Ethiopia & North Africa",
+        "Jordan / UAE / Oman",
+        "Central Asia & LatAm"
+      ],
+      "vehicle_a": {
+        "name": "BYD Seagull 405km Flying",
+        "url": "https://zamyuauto.com/vehicles/byd-seagull-2026-405km-flying-edition-28",
+        "powertrain": "BEV (Pure Electric)",
+        "displacement": "Electric",
+        "drivetrain": "FWD",
+        "max_power": "55 kW"
+      },
+      "vehicle_b": {
+        "name": "Geely EX2 (Xingyuan) 310km",
+        "url": "https://zamyuauto.com/vehicles/geely-ex2-2026-5",
+        "powertrain": "BEV (Pure Electric)",
+        "displacement": "Electric",
+        "drivetrain": "RWD",
+        "max_power": "58 kW"
+      }
+    },
+    {
+      "slug": "byd-seal-06-dmi-vs-byd-seal-05",
+      "url": "https://zamyuauto.com/compare/byd-seal-06-dmi-vs-byd-seal-05",
+      "segment": "High-Stock 1.5L PHEV Sedans",
+      "target_markets": [
+        "Nigeria & West Africa Fleets",
+        "UAE / Jordan / Egypt",
+        "Uzbekistan & CIS Ride-Hailing"
+      ],
+      "vehicle_a": {
+        "name": "BYD Seal 06 DM-i 128km",
+        "url": "https://zamyuauto.com/vehicles/byd-seal-06-dm-i-2026-128km-smart-enjoyment-63",
+        "powertrain": "PHEV (Plug-in Hybrid)",
+        "displacement": "1.5L",
+        "drivetrain": "FWD",
+        "max_power": "120 kW"
+      },
+      "vehicle_b": {
+        "name": "BYD Seal 05 DM-i 128km",
+        "url": "https://zamyuauto.com/vehicles/byd-seal-05-2026-3",
+        "powertrain": "PHEV (Plug-in Hybrid)",
+        "displacement": "1.5L",
+        "drivetrain": "FWD",
+        "max_power": "120 kW"
+      }
+    },
+    {
+      "slug": "toyota-corolla-vs-honda-fit",
+      "url": "https://zamyuauto.com/compare/toyota-corolla-vs-honda-fit",
+      "segment": "Proven Used LHD Japanese Commuters",
+      "target_markets": [
+        "Nigeria & West Africa (Confirm Port Age)",
+        "Ghana & Guinea",
+        "UAE & Re-Export Buyers"
+      ],
+      "vehicle_a": {
+        "name": "2017 Toyota Corolla 1.2T",
+        "url": "https://zamyuauto.com/vehicles/toyota-corolla-1-2t-gl-i-2017-48",
+        "powertrain": "Petrol (92#)",
+        "displacement": "1.2T",
+        "drivetrain": "FWD",
+        "max_power": "85 kW"
+      },
+      "vehicle_b": {
+        "name": "2017 Honda Fit (Jazz) 1.5L",
+        "url": "https://zamyuauto.com/vehicles/honda-fit-jazz-1-5l-cvt-lx-comfort-2017-75",
+        "powertrain": "Petrol (92#)",
+        "displacement": "1.5L",
+        "drivetrain": "FWD",
+        "max_power": "96 kW"
+      }
+    },
+    {
+      "slug": "geely-atlas-vs-kia-stonic",
+      "url": "https://zamyuauto.com/compare/geely-atlas-vs-kia-stonic",
+      "segment": "High-Volume Sub-2.0L Petrol Crossovers",
+      "target_markets": [
+        "Nigeria & West Africa",
+        "Algeria / Morocco / Tunisia",
+        "Central Asia & Caucasus"
+      ],
+      "vehicle_a": {
+        "name": "Geely Atlas (Boyue) 1.5TD",
+        "url": "https://zamyuauto.com/vehicles/geely-atlas-boyue-2026-1-5td-premium-62",
+        "powertrain": "Petrol (92#)",
+        "displacement": "1.5T",
+        "drivetrain": "FWD",
+        "max_power": "133 kW"
+      },
+      "vehicle_b": {
+        "name": "Kia Stonic (KX1) 1.4L",
+        "url": "https://zamyuauto.com/vehicles/kia-stonic-kx1-2026-1-4l-sunroof-version-61",
+        "powertrain": "Petrol (92#)",
+        "displacement": "1.4L",
+        "drivetrain": "FWD",
+        "max_power": "73.6 kW"
+      }
+    },
+    {
+      "slug": "xiaomi-su7-max-vs-yangwang-u8l",
+      "url": "https://zamyuauto.com/compare/xiaomi-su7-max-vs-yangwang-u8l",
+      "segment": "Flagship Halo Performance & Luxury",
+      "target_markets": [
+        "UAE / Saudi / Qatar Luxury Showrooms",
+        "Russia & Kazakhstan VIP",
+        "Global Halo Collectors"
+      ],
+      "vehicle_a": {
+        "name": "Xiaomi SU7 Max AWD",
+        "url": "https://zamyuauto.com/vehicles/xiaomi-2024-su-7-max-awd-86",
+        "powertrain": "BEV (Pure Electric)",
+        "displacement": "Electric",
+        "drivetrain": "AWD",
+        "max_power": "495 kW"
+      },
+      "vehicle_b": {
+        "name": "BYD Yangwang U8 L Dingshi",
+        "url": "https://zamyuauto.com/vehicles/byd-yangwang-u8-l-2025-dingshi-edition-74",
+        "powertrain": "EREV (Extended-Range Hybrid)",
+        "displacement": "2.0L",
+        "drivetrain": "AWD",
+        "max_power": "880 kW"
+      }
+    },
+    {
+      "slug": "wuling-yangguang-vs-dongfeng-v8e",
+      "url": "https://zamyuauto.com/compare/wuling-yangguang-vs-dongfeng-v8e",
+      "segment": "Commercial Electric Cargo Vans",
+      "target_markets": [
+        "UAE / Saudi Last-Mile Logistics",
+        "Ethiopia & African Urban Delivery",
+        "Uzbekistan & CIS Commercial Fleets"
+      ],
+      "vehicle_a": {
+        "name": "Wuling Yangguang EV Van",
+        "url": "https://zamyuauto.com/vehicles/wuling-yangguang-2026-6",
+        "powertrain": "BEV (Pure Electric)",
+        "displacement": "Electric",
+        "drivetrain": "RWD",
+        "max_power": "100 kW"
+      },
+      "vehicle_b": {
+        "name": "Dongfeng Furuitong V8E Van",
+        "url": "https://zamyuauto.com/vehicles/dongfeng-furuitong-v8e-2026-83",
+        "powertrain": "BEV (Pure Electric)",
+        "displacement": "zero emission",
+        "drivetrain": "RWD",
+        "max_power": "110 kW"
+      }
+    }
+  ]
+}

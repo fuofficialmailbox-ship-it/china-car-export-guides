@@ -12,13 +12,19 @@ Published and maintained by **ZAMYU AUTO** ([Changsha Zanyuhang Trading Co., Ltd
 
 - **Static Web Index (GitHub Pages):** https://fuofficialmailbox-ship-it.github.io/china-car-export-guides/
 - **Structured 28-Market JSON Feed:** https://fuofficialmailbox-ship-it.github.io/china-car-export-guides/data/markets-2026.json
+- **Interactive Tools & 13-Pair VS Index (GitHub Pages):** https://fuofficialmailbox-ship-it.github.io/china-car-export-guides/tools.html
+- **13-Pair Vehicle Comparison JSON Dataset:** https://fuofficialmailbox-ship-it.github.io/china-car-export-guides/data/compare-matrix-2026.json
 - **Pre-Shipment Export Compliance Checklist (Gist):** https://gist.github.com/fuofficialmailbox-ship-it/0db80acf051008d228c4123892e962e0
+- **Nigeria 2026 Compliance & VS Matrix Cheat Sheet (Gist):** https://gist.github.com/fuofficialmailbox-ship-it/e8a9d24ef36639d432d86b639b8586e1
 - **DEV Community Dataset Release:** [Open 28-Market Compliance Dataset (JSON + llms.txt)](https://dev.to/zamyuauto/open-28-market-china-vehicle-export-compliance-dataset-json-llmstxt-1g60) · [ZAMYU AUTO on DEV](https://dev.to/zamyuauto)
 - **Multilingual Compliance Summaries (Telegraph):** [English (28 Markets)](https://telegra.ph/China-Car-Export-Import-Compliance-Guides-28-Markets--2026-12-14) · [Русский (СНГ и Россия)](https://telegra.ph/Import-avtomobilej-iz-Kitaya-v-SNG-i-Rossiyu-2026-spravochnik-ZAMYU-AUTO-12-14) · [العربية (الشرق الأوسط)](https://telegra.ph/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D8%B3%D8%AA%D9%8A%D8%B1%D8%A7%D8%AF-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D9%85%D9%86-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7-2026--ZAMYU-AUTO-12-14)
 
 | Resource | URL | Description |
 |---|---|---|
 | Main B2B Portal | https://zamyuauto.com/ | 6 languages (`EN` / `ZH` / `ES` / `FR` / `RU` / `AR`) |
+| Free 28-Country Import Compliance Checker | https://zamyuauto.com/import-checker.html | Interactive 6-language tool for age limits, LHD/RHD & China 180-day rule |
+| 2026 Vehicle Comparison VS Matrix | https://zamyuauto.com/compare.html | 13 flagship 6-language VS reports + 38-model live spec comparator |
+| Nigeria 2026 LHD Export Hub | https://zamyuauto.com/market-nigeria.html | Sub-2.0L petrol & hybrid stock, Form M / PAAR / SONCAP & Lagos/Onne rules |
 | 28-Market Import Guides Hub | https://zamyuauto.com/guides/ | Full country-by-country guides with official source links |
 | Vehicle Export Catalog | https://zamyuauto.com/vehicles.html | Active China-origin new & used vehicles for B2B export |
 | Company & Registration Verification | https://zamyuauto.com/about.html | Domestic entity (`USCC 91430100MAKJM5U99C`) & Hong Kong settlement affiliate (`BRN 81648031`) |
@@ -79,6 +85,14 @@ Published and maintained by **ZAMYU AUTO** ([Changsha Zanyuhang Trading Co., Ltd
 | **Turkmenistan** | Excise per cc, duty + 15% VAT, LHD only, import licence requirement, overland transit routes | [EN](https://zamyuauto.com/guides/en/turkmenistan.html) · [ZH](https://zamyuauto.com/guides/zh/turkmenistan.html) · [AR](https://zamyuauto.com/guides/ar/turkmenistan.html) · [FR](https://zamyuauto.com/guides/fr/turkmenistan.html) · [RU](https://zamyuauto.com/guides/ru/turkmenistan.html) |
 
 ---
+
+## 2026 Deep-Dive Playbooks & Telegraph Mirrors
+
+- [China Used-Car Export 180-Day Rule 2026 (Notice [2025] No. 648)](https://zamyuauto.com/news/21)
+- [Top Chinese Models for Algeria, Egypt, Saudi & Uzbekistan (2026)](https://zamyuauto.com/news/22)
+- [FOB vs CIF for China Car Exports 2026: Cost Breakdown & Documents](https://zamyuauto.com/news/23)
+- [How to Verify a Chinese Car Exporter (5-Step Checklist)](https://zamyuauto.com/news/24)
+- Telegraph Reference Mirrors: [Nigeria 2026 Import & Models](https://telegra.ph/Nigeria-Car-Import-2026-LHD-Rules-Form-M-Sub-20L--Models-ZAMYU-AUTO-12-14) · [13-Pair Export VS Matrix](https://telegra.ph/2026-Chinese-Export-Car-Comparisons-13-Pair-VS-Matrix-ZAMYU-AUTO-12-14)
 
 ## Publisher & Trade Entity Disclosures
 
