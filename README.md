@@ -10,6 +10,10 @@ Published and maintained by **ZAMYU AUTO** ([Changsha Zanyuhang Trading Co., Ltd
 
 ## Live Portal & Machine-Readable Endpoints
 
+- **Static Web Index (GitHub Pages):** https://fuofficialmailbox-ship-it.github.io/china-car-export-guides/
+- **Structured 28-Market JSON Feed:** https://fuofficialmailbox-ship-it.github.io/china-car-export-guides/data/markets-2026.json
+- **Pre-Shipment Export Compliance Checklist (Gist):** https://gist.github.com/fuofficialmailbox-ship-it/0db80acf051008d228c4123892e962e0
+
 | Resource | URL | Description |
 |---|---|---|
 | Main B2B Portal | https://zamyuauto.com/ | 6 languages (`EN` / `ZH` / `ES` / `FR` / `RU` / `AR`) |
