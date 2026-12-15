@@ -11,6 +11,7 @@ Published and maintained by **ZAMYU AUTO** ([Changsha Zanyuhang Trading Co., Ltd
 ## Live Portal & Machine-Readable Endpoints
 
 - **Static Web Index (GitHub Pages):** https://fuofficialmailbox-ship-it.github.io/china-car-export-guides/
+- **Permanent Open Dataset Archive (CERN Zenodo DOI):** [https://doi.org/10.5281/zenodo.25229529](https://doi.org/10.5281/zenodo.25229529) ([Record #25229529](https://zenodo.org/records/25229529))
 - **Structured 28-Market JSON Feed:** https://fuofficialmailbox-ship-it.github.io/china-car-export-guides/data/markets-2026.json
 - **Interactive Tools & 13-Pair VS Index (GitHub Pages):** https://fuofficialmailbox-ship-it.github.io/china-car-export-guides/tools.html
 - **13-Pair Vehicle Comparison JSON Dataset:** https://fuofficialmailbox-ship-it.github.io/china-car-export-guides/data/compare-matrix-2026.json
@@ -18,7 +19,7 @@ Published and maintained by **ZAMYU AUTO** ([Changsha Zanyuhang Trading Co., Ltd
 - **2026 Middle East & Central Asia Tariff Hubs Cheat Sheet (Gist):** https://gist.github.com/fuofficialmailbox-ship-it/5ad44cde42ffbb7985ec0951f8021625
 - **Nigeria 2026 Compliance & VS Matrix Cheat Sheet (Gist):** https://gist.github.com/fuofficialmailbox-ship-it/e8a9d24ef36639d432d86b639b8586e1
 - **5 New Country Hubs (KZ/DZ/RU/GH/KE) & All 28 Tariff Quick Tables (Gist #4):** https://gist.github.com/fuofficialmailbox-ship-it/9e538c9ad0422cc626ee16b3338372ce
-- **DEV Community Dataset Release:** [Open 28-Market Compliance Dataset (JSON + llms.txt)](https://dev.to/zamyuauto/open-28-market-china-vehicle-export-compliance-dataset-json-llmstxt-1g60) · [Zero-Framework 6-Language SSR & 78-Page VS Matrix](https://dev.to/zamyuauto/zero-framework-6-language-ssr-building-a-28-country-car-import-checker-78-page-vs-matrix-in-345p) · [ZAMYU AUTO on DEV](https://dev.to/zamyuauto)
+- **DEV Community Dataset Release:** [Open 28-Market Compliance Dataset (JSON + llms.txt)](https://dev.to/zamyuauto/open-28-market-china-vehicle-export-compliance-dataset-json-llmstxt-1g60) · [Zero-Framework 6-Language SSR & 78-Page VS Matrix](https://dev.to/zamyuauto/zero-framework-6-language-ssr-building-a-28-country-car-import-checker-78-page-vs-matrix-in-345p) · [2026 10 Country Hubs & 28 Quantified Tariff Tables](https://dev.to/zamyuauto/2026-middle-east-africa-cis-car-import-tariffs-10-country-hubs-28-quantified-tables-ob2) · [ZAMYU AUTO on DEV](https://dev.to/zamyuauto)
 - **Multilingual Compliance Summaries (Telegraph):** [English (28 Markets)](https://telegra.ph/China-Car-Export-Import-Compliance-Guides-28-Markets--2026-12-14) · [Русский (СНГ и Россия)](https://telegra.ph/Import-avtomobilej-iz-Kitaya-v-SNG-i-Rossiyu-2026-spravochnik-ZAMYU-AUTO-12-14) · [العربية (الشرق الأوسط)](https://telegra.ph/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D8%B3%D8%AA%D9%8A%D8%B1%D8%A7%D8%AF-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D9%85%D9%86-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7-2026--ZAMYU-AUTO-12-14)
 
 | Resource | URL | Description |
