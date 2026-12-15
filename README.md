@@ -12,6 +12,7 @@ Published and maintained by **ZAMYU AUTO** ([Changsha Zanyuhang Trading Co., Ltd
 
 - **Static Web Index (GitHub Pages):** https://fuofficialmailbox-ship-it.github.io/china-car-export-guides/
 - **Permanent Open Dataset Archive (CERN Zenodo DOI):** [https://doi.org/10.5281/zenodo.25229529](https://doi.org/10.5281/zenodo.25229529) ([Record #25229529](https://zenodo.org/records/25229529))
+- **Hugging Face Open Dataset (AI/LLM Mirror):** [https://huggingface.co/datasets/zamyuauto/china-car-export-compliance-2026](https://huggingface.co/datasets/zamyuauto/china-car-export-compliance-2026) ([Profile](https://huggingface.co/zamyuauto))
 - **Structured 28-Market JSON Feed:** https://fuofficialmailbox-ship-it.github.io/china-car-export-guides/data/markets-2026.json
 - **Interactive Tools & 13-Pair VS Index (GitHub Pages):** https://fuofficialmailbox-ship-it.github.io/china-car-export-guides/tools.html
 - **13-Pair Vehicle Comparison JSON Dataset:** https://fuofficialmailbox-ship-it.github.io/china-car-export-guides/data/compare-matrix-2026.json
