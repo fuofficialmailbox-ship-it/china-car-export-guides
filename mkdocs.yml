@@ -1,0 +1,11 @@
+site_name: China Car Export Compliance & Tariff Reference (2026)
+site_description: Open 28-market reference covering China vehicle export rules, 2026 tariff quick tables, age limits, RHD/LHD compliance, and 10 priority B2B market hubs by ZAMYU AUTO.
+site_author: ZAMYU AUTO (Changsha Zanyuhang Trading Co., Ltd.)
+docs_dir: rtd-docs
+theme:
+  name: readthedocs
+nav:
+  - Overview: index.md
+  - 10 Priority B2B Market Hubs: priority-markets.md
+  - 28-Market Tariff Quick Tables: tariff-tables.md
+  - Interactive Tools & Open Datasets: tools-and-datasets.md
