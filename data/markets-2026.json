@@ -23,7 +23,9 @@
         "zh": "https://zamyuauto.com/guides/zh/saudi-arabia.html",
         "ar": "https://zamyuauto.com/guides/ar/saudi-arabia.html",
         "fr": "https://zamyuauto.com/guides/fr/saudi-arabia.html"
-      }
+      },
+      "b2b_hub": "https://zamyuauto.com/market-saudi.html",
+      "tariff_quick_table": "https://zamyuauto.com/guides/en/saudi-arabia.html#tariff-quick-table"
     },
     {
       "region": "Middle East",
@@ -34,7 +36,9 @@
         "zh": "https://zamyuauto.com/guides/zh/uae.html",
         "ar": "https://zamyuauto.com/guides/ar/uae.html",
         "fr": "https://zamyuauto.com/guides/fr/uae.html"
-      }
+      },
+      "b2b_hub": "https://zamyuauto.com/market-uae.html",
+      "tariff_quick_table": "https://zamyuauto.com/guides/en/uae.html#tariff-quick-table"
     },
     {
       "region": "Middle East",
@@ -133,7 +137,9 @@
         "zh": "https://zamyuauto.com/guides/zh/nigeria.html",
         "ar": "https://zamyuauto.com/guides/ar/nigeria.html",
         "fr": "https://zamyuauto.com/guides/fr/nigeria.html"
-      }
+      },
+      "b2b_hub": "https://zamyuauto.com/market-nigeria.html",
+      "tariff_quick_table": "https://zamyuauto.com/guides/en/nigeria.html#tariff-quick-table"
     },
     {
       "region": "Africa",
@@ -155,7 +161,9 @@
         "zh": "https://zamyuauto.com/guides/zh/egypt.html",
         "ar": "https://zamyuauto.com/guides/ar/egypt.html",
         "fr": "https://zamyuauto.com/guides/fr/egypt.html"
-      }
+      },
+      "b2b_hub": "https://zamyuauto.com/market-egypt.html",
+      "tariff_quick_table": "https://zamyuauto.com/guides/en/egypt.html#tariff-quick-table"
     },
     {
       "region": "Africa",
@@ -188,7 +196,8 @@
         "zh": "https://zamyuauto.com/guides/zh/algeria.html",
         "ar": "https://zamyuauto.com/guides/ar/algeria.html",
         "fr": "https://zamyuauto.com/guides/fr/algeria.html"
-      }
+      },
+      "tariff_quick_table": "https://zamyuauto.com/guides/en/algeria.html#tariff-quick-table"
     },
     {
       "region": "Africa",
@@ -199,7 +208,8 @@
         "zh": "https://zamyuauto.com/guides/zh/ghana.html",
         "ar": "https://zamyuauto.com/guides/ar/ghana.html",
         "fr": "https://zamyuauto.com/guides/fr/ghana.html"
-      }
+      },
+      "tariff_quick_table": "https://zamyuauto.com/guides/en/ghana.html#tariff-quick-table"
     },
     {
       "region": "Africa",
@@ -255,7 +265,8 @@
         "ar": "https://zamyuauto.com/guides/ar/kazakhstan.html",
         "fr": "https://zamyuauto.com/guides/fr/kazakhstan.html",
         "ru": "https://zamyuauto.com/guides/ru/kazakhstan.html"
-      }
+      },
+      "tariff_quick_table": "https://zamyuauto.com/guides/en/kazakhstan.html#tariff-quick-table"
     },
     {
       "region": "CIS & North Asia",
@@ -267,7 +278,9 @@
         "ar": "https://zamyuauto.com/guides/ar/uzbekistan.html",
         "fr": "https://zamyuauto.com/guides/fr/uzbekistan.html",
         "ru": "https://zamyuauto.com/guides/ru/uzbekistan.html"
-      }
+      },
+      "b2b_hub": "https://zamyuauto.com/market-uzbekistan.html",
+      "tariff_quick_table": "https://zamyuauto.com/guides/en/uzbekistan.html#tariff-quick-table"
     },
     {
       "region": "CIS & North Asia",
@@ -329,5 +342,13 @@
         "ru": "https://zamyuauto.com/guides/ru/turkmenistan.html"
       }
     }
-  ]
+  ],
+  "updated": "2026-12-15",
+  "country_hubs": {
+    "Nigeria": "https://zamyuauto.com/market-nigeria.html",
+    "United Arab Emirates": "https://zamyuauto.com/market-uae.html",
+    "Saudi Arabia": "https://zamyuauto.com/market-saudi.html",
+    "Uzbekistan": "https://zamyuauto.com/market-uzbekistan.html",
+    "Egypt": "https://zamyuauto.com/market-egypt.html"
+  }
 }
