@@ -15,6 +15,7 @@ Published and maintained by **ZAMYU AUTO** ([Changsha Zanyuhang Trading Co., Ltd
 - **Hugging Face Open Dataset (AI/LLM Mirror):** [https://huggingface.co/datasets/zamyuauto/china-car-export-compliance-2026](https://huggingface.co/datasets/zamyuauto/china-car-export-compliance-2026) ([Profile](https://huggingface.co/zamyuauto))
 - **Read the Docs Portal (MkDocs Mirror):** [https://china-car-export-guides.readthedocs.io/en/latest/](https://china-car-export-guides.readthedocs.io/en/latest/)
 - **Blogger 2026 Export Reference:** [https://zamyuauto.blogspot.com/2026/12/2026-china-car-export-compliance-tariff.html](https://zamyuauto.blogspot.com/2026/12/2026-china-car-export-compliance-tariff.html)
+- **Substack Industry Briefing:** [https://zamyuauto.substack.com/p/navigating-2026-china-vehicle-export](https://zamyuauto.substack.com/p/navigating-2026-china-vehicle-export)
 - **Structured 28-Market JSON Feed:** https://fuofficialmailbox-ship-it.github.io/china-car-export-guides/data/markets-2026.json
 - **Interactive Tools & 13-Pair VS Index (GitHub Pages):** https://fuofficialmailbox-ship-it.github.io/china-car-export-guides/tools.html
 - **13-Pair Vehicle Comparison JSON Dataset:** https://fuofficialmailbox-ship-it.github.io/china-car-export-guides/data/compare-matrix-2026.json
