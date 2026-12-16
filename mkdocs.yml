@@ -4,6 +4,7 @@ site_author: ZAMYU AUTO (Changsha Zanyuhang Trading Co., Ltd.)
 docs_dir: rtd-docs
 theme:
   name: readthedocs
+  custom_dir: rtd-overrides
 nav:
   - Overview: index.md
   - 10 Priority B2B Market Hubs: priority-markets.md
