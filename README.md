@@ -14,8 +14,10 @@ Published and maintained by **ZAMYU AUTO** ([Changsha Zanyuhang Trading Co., Ltd
 - **Permanent Open Dataset Archive (CERN Zenodo DOI):** [https://doi.org/10.5281/zenodo.25229529](https://doi.org/10.5281/zenodo.25229529) ([Record #25229529](https://zenodo.org/records/25229529))
 - **Hugging Face Open Dataset (AI/LLM Mirror):** [https://huggingface.co/datasets/zamyuauto/china-car-export-compliance-2026](https://huggingface.co/datasets/zamyuauto/china-car-export-compliance-2026) ([Profile](https://huggingface.co/zamyuauto))
 - **Read the Docs Portal (MkDocs Mirror):** [https://china-car-export-guides.readthedocs.io/en/latest/](https://china-car-export-guides.readthedocs.io/en/latest/)
-- **Blogger 2026 Export Reference:** [https://zamyuauto.blogspot.com/2026/12/2026-china-car-export-compliance-tariff.html](https://zamyuauto.blogspot.com/2026/12/2026-china-car-export-compliance-tariff.html)
-- **WordPress.com 2026 Export Reference:** [https://zamyuauto.wordpress.com/](https://zamyuauto.wordpress.com/)
+- **Blogger 2026 Export Reference:** [All-Market Summary](https://zamyuauto.blogspot.com/2026/12/2026-china-car-export-compliance-tariff.html) · [Middle East GCC Deep-Dive (UAE & Saudi)](https://zamyuauto.blogspot.com/2026/12/2026-middle-east-gcc-car-import.html)
+- **WordPress.com 2026 Export Reference:** [Main Reference](https://zamyuauto.wordpress.com/) · [Africa Compliance Deep-Dive (Nigeria, Ghana & Kenya)](https://zamyuauto.wordpress.com/2026/12/16/2026-africa-vehicle-import-compliance-deep-dive-nigeria-form-m-paar-ghana-customs-and-kenya-rhd-vs-mombasa-lhd-transit/)
+- **Google Sites 2026 Compliance Hub:** [https://sites.google.com/view/zamyu-auto-2026-export-referen](https://sites.google.com/view/zamyu-auto-2026-export-referen)
+- **Cloudflare Pages Open Data & PDF Whitepaper Hub:** [https://zamyu-export-data-2026.pages.dev/](https://zamyu-export-data-2026.pages.dev/) ([PDF Whitepaper](https://zamyu-export-data-2026.pages.dev/zamyu-china-car-export-28-markets-2026.pdf) · [28-Market CSV](https://zamyu-export-data-2026.pages.dev/zamyu-china-car-export-28-markets-2026.csv))
 - **Substack Industry Briefing:** [https://zamyuauto.substack.com/p/navigating-2026-china-vehicle-export](https://zamyuauto.substack.com/p/navigating-2026-china-vehicle-export)
 - **Structured 28-Market JSON Feed:** https://fuofficialmailbox-ship-it.github.io/china-car-export-guides/data/markets-2026.json
 - **Interactive Tools & 13-Pair VS Index (GitHub Pages):** https://fuofficialmailbox-ship-it.github.io/china-car-export-guides/tools.html
