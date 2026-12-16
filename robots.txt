@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fuofficialmailbox-ship-it.github.io/china-car-export-guides/sitemap.xml
