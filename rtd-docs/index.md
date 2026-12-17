@@ -5,7 +5,8 @@ Open technical documentation and structured destination reference maintained by 
 ## Key Portal Resources
 
 - **Official B2B Export Platform**: [zamyuauto.com](https://zamyuauto.com/)
-- **28-Market Import Compliance Checker (6 Languages)**: [Import Compliance Checker](https://zamyuauto.com/import-checker.html)
+- **29-Market Import Compliance Checker (6 Languages, incl. Paraguay)**: [Import Compliance Checker](https://zamyuauto.com/import-checker.html) · [Verificador en Español](https://zamyuauto.com/es/import-checker.html)
+- **Paraguay B2B Import Hub (Ley 4333 / Ley 6925 DNIT)**: [Importar Autos Chinos a Paraguay (ES)](https://zamyuauto.com/es/market-paraguay.html) · [China Car Export to Paraguay (EN)](https://zamyuauto.com/market-paraguay.html)
 - **Live Vehicle Comparison Matrix (13 Pairs / 38 Models)**: [Vehicle Compare Matrix](https://zamyuauto.com/compare.html)
 - **Full 28-Country Import Guides Hub**: [ZAMYU AUTO Import Guides](https://zamyuauto.com/guides/)
 - **Vehicle Inventory Catalog**: [Export Vehicle Inventory](https://zamyuauto.com/vehicles.html)
