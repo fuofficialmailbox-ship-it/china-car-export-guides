@@ -44,6 +44,7 @@ Published and maintained by **ZAMYU AUTO** ([Changsha Zanyuhang Trading Co., Ltd
 | Russia 2026 Export Hub | https://zamyuauto.com/market-russia.html | OTTC/SBKTS, ERA-GLONASS, 160 hp recycling-fee threshold & Vladivostok/Khorgos |
 | Ghana 2026 Export Hub | https://zamyuauto.com/market-ghana.html | GSA GS 4510:2022, 0% BEV import duty, 15% VAT & Tema/Takoradi clearance |
 | Kenya 2026 Export Hub | https://zamyuauto.com/market-kenya.html | Strict split: RHD (≤8-yr, QISJ) domestic vs Mombasa LHD transit |
+| Paraguay 2026 LHD Export Hub (EN / ES) | https://zamyuauto.com/es/market-paraguay.html | Ley N° 4333/2011 (≤10-yr LHD), Ley N° 6925/2022 EV framework, DNIT/SOFIA & Hidrovia Villeta/Asunción ([EN](https://zamyuauto.com/market-paraguay.html)) |
 | 28-Market Import Guides Hub | https://zamyuauto.com/guides/ | Full country-by-country guides with official source links |
 | Vehicle Export Catalog | https://zamyuauto.com/vehicles.html | Active China-origin new & used vehicles for B2B export |
 | Company & Registration Verification | https://zamyuauto.com/about.html | Domestic entity (`USCC 91430100MAKJM5U99C`) & Hong Kong settlement affiliate (`BRN 81648031`) |

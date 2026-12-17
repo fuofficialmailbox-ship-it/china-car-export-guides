@@ -14,7 +14,7 @@ Open technical documentation and structured destination reference maintained by 
 
 ## Scope of This Documentation
 
-1. **[10 Priority B2B Market Hubs](priority-markets.md)** — Dedicated 6-language B2B landing pages covering Nigeria, UAE, Saudi Arabia, Uzbekistan, Egypt, Kazakhstan, Algeria, Russia, Ghana, and Kenya (strictly separating Kenya's RHD domestic market from Mombasa LHD transit corridors).
+1. **[11 Priority B2B Market Hubs](priority-markets.md)** — Dedicated 6-language B2B landing pages covering Paraguay, Nigeria, UAE, Saudi Arabia, Uzbekistan, Egypt, Kazakhstan, Algeria, Russia, Ghana, and Kenya (strictly separating Kenya's RHD domestic market from Mombasa LHD transit corridors).
 2. **[28-Market Tariff Quick Tables](tariff-tables.md)** — Direct anchors to quantified 2026 import duty, VAT/excise, age limit, and clearance checkpoints across Middle East, Africa, CIS/Central Asia, and Latin America.
 3. **[Interactive Tools & Open Datasets](tools-and-datasets.md)** — Direct links to the 6-language interactive compliance checker, 13-pair EV/hybrid/ICE comparison matrix, and mirrored open datasets on GitHub Pages, CERN Zenodo, and Hugging Face.
 

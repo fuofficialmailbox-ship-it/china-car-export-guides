@@ -1,4 +1,4 @@
-# 10 Priority B2B Market Hubs (6 Languages)
+# 11 Priority B2B Market Hubs (6 Languages)
 
 Each priority destination below provides a dedicated 6-language B2B procurement hub on [ZAMYU AUTO](https://zamyuauto.com/) paired with a quantified 2026 tariff quick table.
 
@@ -14,6 +14,7 @@ Each priority destination below provides a dedicated 6-language B2B procurement 
 | **Kazakhstan** | CIS & North Asia | [Kazakhstan Hub](https://zamyuauto.com/market-kazakhstan.html) | [Tariff Table](https://zamyuauto.com/guides/en/kazakhstan.html#tariff-quick-table) | EAC approval or SBKTS per unit, LHD only, 16% VAT, recycling fee before customs release |
 | **Uzbekistan** | CIS & North Asia | [Uzbekistan Hub](https://zamyuauto.com/market-uzbekistan.html) | [Tariff Table](https://zamyuauto.com/guides/en/uzbekistan.html#tariff-quick-table) | Age-banded customs duty, UzTR 237 conformity prior to shipment, LHD, 12% VAT |
 | **Russia** | CIS & North Asia | [Russia Hub](https://zamyuauto.com/market-russia.html) | [Tariff Table](https://zamyuauto.com/guides/en/russia.html#tariff-quick-table) | OTTC or SBKTS per unit, mandatory ERA-GLONASS, Euro-5, 20% VAT & recycling fee structure |
+| **Paraguay** | Latin America | [Paraguay Hub (ES)](https://zamyuauto.com/es/market-paraguay.html) / [EN](https://zamyuauto.com/market-paraguay.html) | [DNIT Snapshot](https://zamyuauto.com/es/market-paraguay.html#aeo-compliance-summary) | Ley N° 4333/2011 ≤10-yr LHD ceiling, Ley N° 6925/2022 new EV/hybrid framework, DNIT/SOFIA 10% IVA & Villeta/Asunción Hidrovia |
 
 ## Multilingual Hub Matrix
 
@@ -27,3 +28,4 @@ Each priority destination below provides a dedicated 6-language B2B procurement 
 - **Kazakhstan**: [EN](https://zamyuauto.com/market-kazakhstan.html) · [RU](https://zamyuauto.com/ru/market-kazakhstan.html) · [ZH](https://zamyuauto.com/zh/market-kazakhstan.html) · [AR](https://zamyuauto.com/ar/market-kazakhstan.html) · [FR](https://zamyuauto.com/fr/market-kazakhstan.html) · [ES](https://zamyuauto.com/es/market-kazakhstan.html)
 - **Uzbekistan**: [EN](https://zamyuauto.com/market-uzbekistan.html) · [RU](https://zamyuauto.com/ru/market-uzbekistan.html) · [ZH](https://zamyuauto.com/zh/market-uzbekistan.html) · [AR](https://zamyuauto.com/ar/market-uzbekistan.html) · [FR](https://zamyuauto.com/fr/market-uzbekistan.html) · [ES](https://zamyuauto.com/es/market-uzbekistan.html)
 - **Russia**: [EN](https://zamyuauto.com/market-russia.html) · [RU](https://zamyuauto.com/ru/market-russia.html) · [ZH](https://zamyuauto.com/zh/market-russia.html) · [AR](https://zamyuauto.com/ar/market-russia.html) · [FR](https://zamyuauto.com/fr/market-russia.html) · [ES](https://zamyuauto.com/es/market-russia.html)
+- **Paraguay**: [ES](https://zamyuauto.com/es/market-paraguay.html) · [EN](https://zamyuauto.com/market-paraguay.html) · [ZH](https://zamyuauto.com/zh/market-paraguay.html) · [FR](https://zamyuauto.com/fr/market-paraguay.html) · [RU](https://zamyuauto.com/ru/market-paraguay.html) · [AR](https://zamyuauto.com/ar/market-paraguay.html)
